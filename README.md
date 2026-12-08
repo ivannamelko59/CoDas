@@ -6,6 +6,7 @@
 - **Документація користувача:** [`docs/user-guide.md`](docs/user-guide.md)
 - **Архітектура проєкту:** [`docs/architecture.md`](docs/architecture.md)
 - **Критерії якості (DoR / DoD):** [`docs/definition-of-done.md`](docs/definition-of-done.md)
+- Вимоги до метрики https://datastudio.google.com/reporting/79711220-42a8-4f20-9643-8ba279bae2cb
 
 ## Основний функціонал (Реліз 1.0)
 - **Паспорт проєкту:** метадані гранту, бюджет, терміни реалізації, анотація та завдання.
